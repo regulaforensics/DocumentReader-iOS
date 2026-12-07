@@ -9,8 +9,8 @@ target 'DocumentReaderSwiftUI-sample' do
   use_frameworks!
 
   # Pods for DocumentReaderSwiftUI-sample
-  pod 'DocumentReader', '~> 9.10.0'
-  pod 'DocumentReaderFullRFID', '~> 9.10.0'
+  pod 'DocumentReader', '~> 9.11.0'
+  pod 'DocumentReaderFullRFID', '~> 9.11.0'
 end
 
 post_install do |installer|

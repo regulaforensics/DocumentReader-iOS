@@ -7,9 +7,9 @@ DEPLOYMENT_TARGET_IOS = '16.0'
 use_frameworks!
 
 target 'mDLSample' do 
-  pod 'BTDevice', '~> 9.10.0'
-  pod 'DocumentReader', '~> 9.10.0'
-  pod 'DocumentReaderBarcodeMRZRFID', '~> 9.10.0'
+  pod 'BTDevice', '~> 9.11.0'
+  pod 'DocumentReader', '~> 9.11.0'
+  pod 'DocumentReaderBarcodeMRZRFID', '~> 9.11.0'
 end
 
 post_install do |installer|

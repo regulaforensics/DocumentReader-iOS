@@ -5,8 +5,8 @@ platform :ios, '16.0'
 DEPLOYMENT_TARGET_IOS = '16.0'
 
 target 'DocumentReaderCertificatePinning' do
-  pod 'DocumentReader', '~> 9.10.0'
-  pod 'DocumentReaderMRZ', '~> 9.10.0'
+  pod 'DocumentReader', '~> 9.11.0'
+  pod 'DocumentReaderMRZ', '~> 9.11.0'
 end
 
 post_install do |installer|
