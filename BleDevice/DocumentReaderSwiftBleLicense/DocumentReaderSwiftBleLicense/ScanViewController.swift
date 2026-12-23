@@ -40,6 +40,7 @@ class ScanViewController: UIViewController {
     }
     
     private func startScanRFID() {
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.startRFIDReader(fromPresenter: self) { action, results, error in
             if action == .complete {
                 if let results = results {

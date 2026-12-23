@@ -203,6 +203,7 @@ class ViewController: UIViewController {
     }
     
     private func startRFIDReading() {
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.startRFIDReader(fromPresenter: self, completion: { [weak self] (action, results, error) in
             guard let self = self else { return }
             DispatchQueue.main.async {

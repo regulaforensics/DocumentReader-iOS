@@ -223,6 +223,7 @@ class ViewController: UIViewController {
             }
         } else {
             ///** Starting RFIDReader (Native | 1120)
+            DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
             DocReader.shared.startRFIDReader(fromPresenter: self, completion: { (action, results, error) in
                 switch action {
                 case .complete:

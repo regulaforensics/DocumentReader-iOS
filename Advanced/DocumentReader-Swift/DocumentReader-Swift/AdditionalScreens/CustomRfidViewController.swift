@@ -52,6 +52,7 @@ class CustomRfidViewController: UIViewController {
     }
     
     func startReadRFID() {
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.readRFID({ (action, notification) in
             switch action {
             case .searchingTag:

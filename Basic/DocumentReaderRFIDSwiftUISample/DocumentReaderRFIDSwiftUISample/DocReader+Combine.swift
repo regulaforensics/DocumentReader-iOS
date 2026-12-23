@@ -32,6 +32,7 @@ extension DocReader {
   func readRFID() -> AnyPublisher<DocumentReaderResults, Error> {
     Deferred {
       Future<DocumentReaderResults, Error> { promise in
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.readRFID(nil) { action, results, error, codes in
           if let error = error {
             promise(.failure(error))
@@ -47,6 +48,7 @@ extension DocReader {
   func readRFIDController(presenter: UIViewController) -> AnyPublisher<DocumentReaderResults, Error> {
     Deferred {
       Future<DocumentReaderResults, Error> { promise in
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.startRFIDReader(fromPresenter: presenter) { action, results, error in
           if let error = error {
             promise(.failure(error))

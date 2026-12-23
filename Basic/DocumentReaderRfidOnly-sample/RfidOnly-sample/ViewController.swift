@@ -316,6 +316,7 @@ class ViewController: UIViewController {
             rfid.password = passwordValues[selectedKeyType] ?? ""
         }
 
+        DocReader.shared.rfidScenario.nfcPollingOptions = [.iso14443, .pace]
         DocReader.shared.startRFIDReader(fromPresenter: self) { [weak self] action, results, error in
             guard let self else { return }
             switch action {
